@@ -1,0 +1,6 @@
+{
+  "name": "WrtPulse — Monitor OpenWrt",
+  "description": "Aplikasi login dan monitoring router OpenWrt berbasis ubus RPC untuk memantau trafik jaringan, perangkat terhubung, dan log sistem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
